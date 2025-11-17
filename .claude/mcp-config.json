@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "hikari-project": {
+      "command": "node",
+      "args": [".claude/mcp-server.js"],
+      "cwd": "${workspaceFolder}",
+      "env": {
+        "PROJECT_ROOT": "${workspaceFolder}"
+      }
+    }
+  }
+}
